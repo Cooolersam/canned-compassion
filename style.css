@@ -158,7 +158,6 @@ main {
 .detail-card {
   background: var(--cream-deep);
   border: 1px solid var(--peach-soft);
-  border-radius: 14px;
   padding: 28px 24px;
   text-align: center;
   box-shadow: var(--shadow);
@@ -237,7 +236,6 @@ main {
 .item {
   background: var(--cream-deep);
   border: 1px solid var(--peach-soft);
-  border-radius: 10px;
   padding: 14px 16px;
   display: flex;
   align-items: center;
@@ -274,7 +272,6 @@ main {
   background: var(--tomato);
   color: var(--cream);
   padding: 4px 8px;
-  border-radius: 999px;
   white-space: nowrap;
   animation: badge-pulse 2.5s ease-in-out infinite;
 }
@@ -304,7 +301,6 @@ main {
 .recipient-card {
   background: var(--ink);
   color: var(--cream);
-  border-radius: 16px;
   padding: 40px 32px;
   max-width: 640px;
   margin: 0 auto;
